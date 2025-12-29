@@ -1,6 +1,6 @@
 # Package
 
-version       = "0.0.1"
+version       = "0.0.2"
 author        = "jasagiri"
 description   = "Online learning library with LoRA adapters, shadow evaluation, and gating"
 license       = "MIT"
@@ -14,4 +14,5 @@ requires "nimml_core >= 0.0.4"
 # Tasks
 task test, "Run tests":
   exec "nim c -r --path:../nim-ml-core/src tests/test_adapter.nim"
+  exec "nim c -r --path:../nim-ml-core/src tests/test_shadow_eval.nim"
 
