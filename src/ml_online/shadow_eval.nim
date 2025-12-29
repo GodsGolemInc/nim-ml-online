@@ -3,7 +3,7 @@
 ## Evaluates new adapters in shadow mode before promotion.
 
 import std/[options, tables, times, strformat, json, math, strutils, algorithm]
-import nimml_core
+import ml_core
 import adapter
 
 type

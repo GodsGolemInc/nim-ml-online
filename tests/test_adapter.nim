@@ -2,8 +2,8 @@
 
 import unittest
 import std/[options, tables, times, strutils, json]
-import nimml_core
-import ../src/nimml_online/adapter
+import ml_core
+import ../src/ml_online/adapter
 
 suite "Adapter Spec":
   test "create default LoRA spec":

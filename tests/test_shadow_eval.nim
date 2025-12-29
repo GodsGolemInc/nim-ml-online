@@ -2,9 +2,9 @@
 
 import unittest
 import std/[options, tables, strutils, json, math]
-import nimml_core
-import ../src/nimml_online/adapter
-import ../src/nimml_online/shadow_eval
+import ml_core
+import ../src/ml_online/adapter
+import ../src/ml_online/shadow_eval
 
 suite "Metric Spec":
   test "create metric spec":

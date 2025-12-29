@@ -3,7 +3,7 @@
 ## Manages LoRA and other adapter types for online learning.
 
 import std/[options, tables, times, strformat, json]
-import nimml_core
+import ml_core
 
 type
   AdapterError* = object of CatchableError

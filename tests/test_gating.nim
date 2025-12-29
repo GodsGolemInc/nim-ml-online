@@ -2,10 +2,10 @@
 
 import unittest
 import std/[options, tables, times, strutils]
-import nimml_core
-import ../src/nimml_online/adapter
-import ../src/nimml_online/shadow_eval
-import ../src/nimml_online/gating
+import ml_core
+import ../src/ml_online/adapter
+import ../src/ml_online/shadow_eval
+import ../src/ml_online/gating
 
 suite "Gating Condition":
   test "create condition":
