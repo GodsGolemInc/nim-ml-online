@@ -13,7 +13,7 @@ requires "ml_core >= 0.0.4"
 
 # Tasks
 task test, "Run tests":
-  exec "nim c -r --path:../nim-ml-core/src tests/test_adapter.nim"
-  exec "nim c -r --path:../nim-ml-core/src tests/test_shadow_eval.nim"
-  exec "nim c -r --path:../nim-ml-core/src tests/test_gating.nim"
+  exec "nim c -r --path:../_release/nim-ml-core/src tests/test_adapter.nim"
+  exec "nim c -r --path:../_release/nim-ml-core/src tests/test_shadow_eval.nim"
+  exec "nim c -r --path:../_release/nim-ml-core/src tests/test_gating.nim"
 
